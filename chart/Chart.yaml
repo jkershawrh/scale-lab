@@ -1,0 +1,18 @@
+apiVersion: v2
+name: scale-lab
+description: "Scale inference on Xeon + Intel accelerator: route and meter at scale"
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+maintainers:
+  - name: praxis-lab factory
+    url: https://github.com/jkershawrh/praxis-lab
+keywords: [scale, openshift-ai, quickstart]
+dependencies:
+  - name: semantic-routing
+    version: 0.1.0
+    repository: file://../semantic-routing-quickstart/chart
+  - name: token-cost
+    version: 0.1.0
+    repository: file://../token-cost-quickstart/chart
+
